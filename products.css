@@ -1,0 +1,171 @@
+/* ==========================================================
+   products.css  -  styles for products.html only
+   Load AFTER style.css. Uses only the site palette below.
+   ========================================================== */
+:root{--y:#ffc20e;--o:#ff8a00;--bg:#0a0c10;--bg2:#12151b;--line:rgba(255,255,255,.09);--mut:#9aa4b2}
+
+/* ---------- Filter pills ---------- */
+#pfilters{gap:.25rem}
+#pfilters .nav-link{
+  cursor:pointer;
+  background:rgba(255,255,255,.04);
+  padding:.55rem 1.4rem;
+  font-size:.92rem;
+  transition:border-color .25s,color .25s,background .25s,transform .25s;
+}
+#pfilters .nav-link:hover{border-color:var(--y);color:var(--y)!important;transform:translateY(-2px)}
+#pfilters .nav-link.active{
+  background:linear-gradient(90deg,var(--y),var(--o));
+  color:var(--bg)!important;
+  border-color:transparent;
+  font-weight:700;
+}
+#pfilters .nav-link:focus-visible,
+.p-card .btn:focus-visible{outline:2px solid var(--y);outline-offset:3px}
+
+/* ---------- Product grid ---------- */
+.p-item{transition:opacity .45s,transform .45s}
+.p-item.off{display:none}
+
+.p-card{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+  background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));
+}
+/* accent bar that grows on hover */
+.p-card::after{
+  content:"";
+  position:absolute;left:0;right:0;bottom:0;height:4px;
+  background:linear-gradient(90deg,var(--y),var(--o));
+  transform:scaleX(0);transform-origin:left;
+  transition:transform .45s;
+}
+.p-card:hover::after{transform:scaleX(1)}
+
+/* image area */
+.p-card .p-img{
+  position:relative;
+  aspect-ratio:4/3;
+  overflow:hidden;
+  background:var(--bg2);
+  border-bottom:1px solid var(--line);
+}
+.p-card .p-img::before{            /* soft fade into the card body */
+  content:"";
+  position:absolute;inset:auto 0 0 0;height:45%;
+  background:linear-gradient(transparent,rgba(10,12,16,.75));
+  z-index:1;pointer-events:none;
+}
+.p-card .p-img img{
+  width:100%;height:100%;
+  object-fit:cover;
+  transition:transform .7s,filter .5s;
+}
+.p-card:hover .p-img img{transform:scale(1.08)}
+
+/* category badge */
+.p-card .badge{
+  position:absolute;z-index:2;
+  top:14px;left:14px;
+  background:var(--y)!important;
+  color:var(--bg);
+  font-weight:700;
+  letter-spacing:.5px;
+  padding:.45em .8em;
+  border-radius:50px;
+  box-shadow:0 6px 16px rgba(0,0,0,.4);
+}
+
+/* text area */
+.p-card .p-body{
+  display:flex;
+  flex-direction:column;
+  flex:1;
+  padding:1.5rem 1.5rem 1.6rem;
+}
+.p-card .p-body h4{
+  font-size:1.2rem;
+  margin-bottom:.6rem;
+  transition:color .3s;
+}
+.p-card:hover .p-body h4{color:var(--y)}
+.p-card .p-body p{
+  flex:1;
+  font-size:.95rem;
+  line-height:1.6;
+  color:var(--mut)!important;
+}
+
+/* tags */
+.p-tags{margin-bottom:.6rem}
+.p-tags span{
+  display:inline-block;
+  margin:0 .35rem .45rem 0;
+  padding:.2rem .7rem;
+  font-size:.75rem;
+  font-weight:500;
+  color:var(--mut);
+  border:1px solid var(--line);
+  border-radius:50px;
+  background:rgba(255,255,255,.05);
+  transition:border-color .3s,color .3s;
+}
+.p-card:hover .p-tags span{border-color:rgba(255,194,14,.4);color:#e8ebf0}
+
+/* "Ask for pricing" button */
+.p-card .btn{
+  align-self:flex-start;
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.5rem 1.2rem;
+}
+.p-card .btn i{color:var(--y);transition:color .25s}
+.p-card .btn:hover{background:linear-gradient(90deg,var(--y),var(--o));border-color:transparent;color:var(--bg)}
+.p-card .btn:hover i{color:var(--bg)}
+
+/* ---------- "Also available" extras ---------- */
+.mini{
+  display:flex;
+  gap:1.1rem;
+  align-items:flex-start;
+}
+.mini .icon-box{
+  flex:none;
+  width:52px;height:52px;
+  font-size:1.4rem;
+  color:var(--bg);
+  transition:transform .4s;
+}
+.mini:hover .icon-box{transform:rotate(-8deg) scale(1.08)}
+.mini h5{font-family:'Poppins',sans-serif;font-weight:600;margin-bottom:.35rem}
+.mini p{font-size:.93rem}
+
+/* ---------- Closing call-to-action panel ---------- */
+main section:last-of-type > .container > .glass{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(600px 240px at 100% 0%,rgba(255,194,14,.16),transparent 65%),
+    radial-gradient(500px 240px at 0% 100%,rgba(255,138,0,.12),transparent 65%),
+    rgba(255,255,255,.04);
+}
+main section:last-of-type > .container > .glass:hover{transform:none}  /* keep the big panel still */
+main section:last-of-type > .container > .glass .btn{margin:.35rem}
+
+/* ---------- Responsive ---------- */
+@media(max-width:991px){
+  .p-card .p-img{aspect-ratio:16/10}
+}
+@media(max-width:575px){
+  #pfilters{flex-wrap:wrap}
+  #pfilters .nav-link{padding:.45rem 1.1rem;font-size:.85rem}
+  .p-card .p-body{padding:1.25rem}
+  main section:last-of-type > .container > .glass{padding:2rem 1.25rem!important}
+}
+
+/* ---------- Respect reduced-motion settings ---------- */
+@media(prefers-reduced-motion:reduce){
+  .p-card,.p-card *,.p-item,#pfilters .nav-link,.mini .icon-box{transition:none!important}
+  .p-card::after{transform:scaleX(1)}
+}

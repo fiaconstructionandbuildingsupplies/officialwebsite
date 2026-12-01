@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>F.I.A Building Supplies &amp; Construction</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 brand-font fw-bold" href="index.html">
+          <img src="Images/fia_logo.jpg" alt="F.I.A logo">
+          <span>F.I.A <span class="text-grad">Building</span></span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#nav"
+                aria-controls="nav" aria-expanded="false"
+                aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="nav">
+
+          <ul class="navbar-nav mx-auto">
+
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+    <a class="nav-link" href="products.html">Products</a>
+</li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="faq.html">FAQ</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="testimonials.html">Testimonials</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact Us</a>
+            </li>
+
+          </ul>
+
+          <div class="d-flex gap-2">
+            <a class="btn btn-ghost btn-sm" href="login.html">Login</a>
+            <a class="btn btn-fia btn-sm" href="register.html">Register</a>
+          </div>
+
+        </div>
+      </div>
+    </nav>
+  </header>
+
+
+  <!-- =================================
+       HERO IMAGE CAROUSEL
+  ================================== -->
+  <section class="hero-carousel">
+
+    <div id="fiaHero"
+         class="carousel slide carousel-fade"
+         data-bs-ride="carousel"
+         data-bs-interval="5000">
+
+      <!-- Carousel Indicators -->
+      <div class="carousel-indicators">
+
+        <button type="button" data-bs-target="#fiaHero"
+                data-bs-slide-to="0"
+                class="active" aria-current="true"
+                aria-label="Slide 1"></button>
+
+        <button type="button" data-bs-target="#fiaHero"
+                data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+
+        <button type="button" data-bs-target="#fiaHero"
+                data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+
+      </div>
+
+      <!-- Carousel Slides -->
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="hero-slide"
+               style="background-image: url('Images/hero1.jpg');">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+              <p class="eyebrow">F.I.A Building Supplies &amp; Construction</p>
+
+              <h1>
+                Building Your Vision,
+                <span class="text-grad">One Project at a Time.</span>
+              </h1>
+
+              <p>
+                Find quality building materials and reliable construction
+                services to bring your ideas to life.
+              </p>
+
+              <div class="d-flex flex-wrap gap-3">
+                <a href="products.html" class="btn btn-fia">Explore Products</a>
+             
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="hero-slide"
+               style="background-image: url('Images/hero2.jpg');">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+              <p class="eyebrow">Quality You Can Trust</p>
+
+              <h1>
+                Everything You Need to
+                <span class="text-grad">Build Better.</span>
+              </h1>
+
+              <p>
+                From essential building supplies to dependable support,
+                we help make every project a success.
+              </p>
+
+              <div class="d-flex flex-wrap gap-3">
+                <a href="products.html" class="btn btn-fia">View Products</a>
+                <a href="contact.html" class="btn btn-ghost">Contact Us</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+          <div class="hero-slide"
+               style="background-image: url('Images/hero3.jpg');">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+              <p class="eyebrow">Your Trusted Building Partner</p>
+
+              <h1>
+                Let's Build Something
+                <span class="text-grad">Great Together.</span>
+              </h1>
+
+              <p>
+                Whether you're starting small or planning something big,
+                F.I.A is here to support your next project.
+              </p>
+
+              <div class="d-flex flex-wrap gap-3">
+                <a href="contact.html" class="btn btn-ghost">Get in Touch</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Previous Button -->
+      <button class="carousel-control-prev" type="button"
+              data-bs-target="#fiaHero" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+
+      <!-- Next Button -->
+      <button class="carousel-control-next" type="button"
+              data-bs-target="#fiaHero" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+
+    </div>
+  </section>
+
+
+  <!-- =================================
+       SERVICES AND WHY CHOOSE FIA
+  ================================== -->
+  <section class="feature-section section-padding">
+    <div class="container">
+
+      <div class="row g-4 align-items-stretch">
+
+        <!-- OUR SERVICES -->
+        <div class="col-lg-6">
+          <div class="services-feature glass h-100">
+
+            <div class="services-content">
+
+              <div class="services-text">
+                <p class="eyebrow">WHAT WE OFFER</p>
+
+                <h2>Our <span class="text-grad">Services</span></h2>
+
+                <ul>
+                  <li>
+                    <i class="bi bi-check-circle-fill"></i>
+                    Building Construction
+                  </li>
+
+                  <li>
+                    <i class="bi bi-check-circle-fill"></i>
+                    Roofing Solutions
+                  </li>
+
+                  <li>
+                    <i class="bi bi-check-circle-fill"></i>
+                    Building Supplies
+                  </li>
+
+                  <li>
+                    <i class="bi bi-check-circle-fill"></i>
+                    General Contracting
+                  </li>
+                </ul>
+<a href="services.html" class="btn btn-fia">Learn More</a>
+              </div>
+              <img src="Images/blueprint-house.jpg"
+                   alt="Building and construction services"
+                   class="services-image">
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="why-feature glass h-100">
+
+            <div>
+              <p class="eyebrow">THE FIA DIFFERENCE</p>
+
+              <h2>Why Choose <span class="text-grad">F.I.A.?</span></h2>
+
+              <div class="why-item">
+                <i class="bi bi-award-fill"></i>
+                <div>
+                  <h5>High-Quality Products</h5>
+                  <p>Quality building materials you can depend on.</p>
+                </div>
+              </div>
+
+              <div class="why-item">
+                <i class="bi bi-tags-fill"></i>
+                <div>
+                  <h5>Competitive Prices</h5>
+                  <p>Great value to help you manage your project budget.</p>
+                </div>
+              </div>
+
+              <div class="why-item">
+                <i class="bi bi-person-check-fill"></i>
+                <div>
+                  <h5>Expert Advice &amp; Support</h5>
+                  <p>Helpful guidance to make your building projects easier.</p>
+                </div>
+              </div>
+
+       <div class="why-item">
+                <i class="bi bi-truck"></i>
+                <div>
+                  <h5>Reliable &amp; On-Time Services</h5>
+                  <p>Dependable service to keep your project moving.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="trust-message">
+              <span class="text-grad">Building with confidence.</span>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+<footer>
+ <div class="container">
+  <div class="row g-4">
+   <div class="col-md-5"><h4 class="text-white brand-font">F.I.A Building Supplies &amp; Construction</h4><p>Construction, roofing and building materials in May Pen, Clarendon, Jamaica.</p></div>
+   <div class="col-6 col-md-3"><h6 class="text-white">Explore</h6><ul class="list-unstyled"><li><a href="about.html">About Us</a></li><li><a href="products.html">Products</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+   <div class="col-6 col-md-4"><h6 class="text-white">Find Us</h6><ul class="list-unstyled"><li><i class="bi bi-geo-alt text-warning"></i> Fernleigh, behind JN Bank, May Pen</li><li><i class="bi bi-telephone text-warning"></i> (876) 828-6936</li><li><a href="https://www.instagram.com/f.i.a_building_supplies/" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram text-warning"></i> @f.i.a_building_supplies</a></li></ul></div>
+  </div>
+  <hr style="border-color:var(--line)"><p class="text-center small mb-0">&copy; 2026 F.I.A Building Supplies &amp; Construction. All rights reserved.</p>
+ </div>
+</footer>
+<div class="hazard"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="JS/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,13 @@
+/* auth.css - extras for login, register and construction pages.
+   Works together with the group's style.css (load style.css first). */
+.auth-hero { min-height: calc(100vh - 6px); display: flex; align-items: center; padding: 120px 0 70px; }
+.auth-card { padding: 2.25rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+.auth-card:hover { transform: none; border-color: var(--line); box-shadow: none; }
+.auth-card .form-label { font-weight: 500; margin-bottom: .4rem; }
+.auth-card .form-label i { color: var(--y); margin-right: .25rem; }
+.toggle-pass { color: var(--y); font-size: .85rem; text-decoration: none; padding: 0; border: 0; background: none; }
+.toggle-pass:hover { color: var(--o); }
+.auth-note { color: var(--mut); font-size: .92rem; }
+.auth-note a { color: var(--y); }
+.auth-note a:hover { color: var(--o); }
+@media (max-width: 991px) { .auth-card { padding: 1.5rem; } }
